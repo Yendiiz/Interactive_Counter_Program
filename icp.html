@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Counter Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="icpDiv">
+     <h2 id="numberDisplay">0</h2>
+    <div id="buttonDiv">
+        <button id="increaseBtn">+</button>
+    <button id="resetBtn"><img src="reset.png" alt="Reset Button" id="resetImg"></button>
+    <button id="decreaseBtn">-</button>
+    </div>
+   </div>
+
+   <script>
+    
+    const numberDisplay = document.getElementById("numberDisplay");
+    const increaseBtn = document.getElementById("increaseBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const decreaseBtn = document.getElementById("decreaseBtn");
+
+    let count = 0;
+
+    increaseBtn.onclick = function(){
+        count++;
+        numberDisplay.textContent = count;
+    }
+
+    decreaseBtn.onclick = function(){
+        count--;
+        numberDisplay.textContent = count;
+    }
+
+    resetBtn.onclick = function(){
+        count = 0;
+        numberDisplay.textContent = count;
+    }
+   </script>
+</body>
+</html>

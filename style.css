@@ -1,0 +1,72 @@
+#icpDiv{
+    background-color: blue;
+    margin-top: 10%;
+    height: 250px;
+    width: 245px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    box-shadow: inset -5px -5px rgba(0, 0, 0, 0.861);
+    
+}
+#resetImg{
+    width: 30px;
+    height: 30px;
+}
+#numberDisplay{
+    color: white;
+    margin-top: 20px;
+    font-size: 48px;
+}
+#buttonDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#increaseBtn{
+    width: 60px;
+    height: 60px;
+    padding: 5px;
+    margin: 5px;
+    font-size: 24px;
+    background-color: rgb(0, 238, 255);
+    color: white;
+    border-radius: 5px;
+}
+#increaseBtn:hover{
+    background-color: rgb(0, 150, 255);
+
+}
+#decreaseBtn{
+     width: 60px;
+    height: 60px;
+    padding: 5px;
+    margin: 5px;
+     font-size: 24px;
+      background-color: rgb(0, 238, 255);
+    color: white;
+    border-radius: 5px;
+}
+#decreaseBtn:hover{
+      background-color: rgb(0, 150, 255);
+
+}
+
+#resetBtn{
+     width: 60px;
+    height: 60px;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px solid rgb(0, 238, 255);
+   
+}
+#resetBtn:hover{
+     background-color: rgb(0, 150, 255);
+
+}
